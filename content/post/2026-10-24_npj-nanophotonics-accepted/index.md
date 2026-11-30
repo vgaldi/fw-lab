@@ -1,5 +1,5 @@
 +++
-title = "Invited review paper on space-time metasurfaces accepted in npj nanophotonics"
+title = "Invited review paper on space-time metasurfaces accepted in npj Nanophotonics"
 date = 2026-10-24
 draft = false
 
@@ -32,6 +32,6 @@ categories = []
 
 Our invited review paper on "Space-time metasurfaces: Recent trends and perspectives,"
 in collaboration with [Tie Jun Cui]'s Group (Southeast University), 
-has been accepted for publication in [*npj nanophotonics*](https://www.nature.com/npjnanophoton/). 
+has been accepted for publication in [*npj Nanophotonics*](https://www.nature.com/npjnanophoton/). 
 
 [Tie Jun Cui]: https://scholar.google.com/citations?user=-h-1eJsAAAAJ&hl=en
