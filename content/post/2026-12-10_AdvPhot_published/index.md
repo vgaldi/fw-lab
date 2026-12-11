@@ -1,6 +1,6 @@
 +++
-title = "Paper on full-space space-time coding metasurfaces accepted in LPR"
-date = 2026-11-24
+title = "Paper on recurrent wave computing in space-time metamaterials published in AdvPhot"
+date = 2026-12-10
 draft = false
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
@@ -14,24 +14,25 @@ categories = []
 # Projects (optional).
 #   Associate this post with one or more of your projects.
 #   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["deep-learning"]` references 
+#   E.g. `projects = ["deep-learning"]` references
 #   `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 # projects = ["internal-project"]
 
 # Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder. 
+# To use, add an image named `featured.jpg/png` to your page's folder.
 [image]
   # Caption (optional)
   caption = ""
 
   # Focal point (optional)
   # Options: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight
-  focal_point = "Center"
+  focal_point = "Right"
 +++
 
-Our paper on "Analytical synthesis of full-space multi-frequency scattering using space-time coding metasurfaces,"
-in collaboration with [Tie Jun Cui]'s Group (Southeast University),
-has been accepted for publication in [*Laser & Photonics Reviews*](https://onlinelibrary.wiley.com/journal/18638899).
+Our paper on ["Recurrent wave computing in space-time metamaterials,"](/publication/ij-238-AP-2026)
+in collaboration with [Carlo Rizza] (University of l'Aquila) and [Nader Engheta] (University of Pennsylvania),
+has been published in *Advanced Photonics*.
 
-[Tie Jun Cui]: https://scholar.google.com/citations?user=-h-1eJsAAAAJ&hl=en
+[Carlo Rizza]: https://scholar.google.it/citations?user=kmPd1kYAAAAJ&hl=it
+[Nader Engheta]: https://engheta.seas.upenn.edu
