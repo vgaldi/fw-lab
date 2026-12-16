@@ -1,5 +1,5 @@
 +++
-title = "Paper on space-time-mode coding metasurfaces published in NATEELCTRON"
+title = "Paper on space-time-mode coding metasurfaces published in NATELECTRON"
 date = 2026-12-16
 draft = false
 
