@@ -15,7 +15,7 @@ weight = 45
 
 +++
 
-* A. Alex-Amor and C. Molero [“Manipulating electromagnetic waves beyond space and time,”](https://www.nature.com/articles/s41928-026-01742-w), *Nature Electronics* Dec. 16, 2026.
+* A. Alex-Amor and C. Molero [“Manipulating electromagnetic waves beyond space and time,”](https://www.nature.com/articles/s41928-026-01742-w), *Nature Electronics*, Dec. 16, 2026.
 
 * I. Fadelli, [“A chaos-modulated metasurface for physical-layer secure communications,”](https://techxplore.com/news/2025-07-chaos-modulated-metasurface-physical-layer.html)
 *Tech Xplore*, July 15, 2025.
