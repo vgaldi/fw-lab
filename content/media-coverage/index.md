@@ -15,7 +15,7 @@ weight = 45
 
 +++
 
-* A. Alex-Amor and C. Molero, [“Manipulating electromagnetic waves beyond space and time,”](https://www.nature.com/articles/s41928-026-01742-w), *Nature Electronics*, Dec. 16, 2026.
+* A. Alex-Amor and C. Molero, [“Manipulating electromagnetic waves beyond space and time,”](https://www.nature.com/articles/s41928-026-01742-w) *Nature Electronics*, Dec. 16, 2026.
 
 * ["One surface, two Jobs: A metasurface that transmits and reflects independently at the same frequency,"](https://scientificinquirer.com/2026/12/16/one-surface-two-jobs-a-metasurface-that-transmits-and-reflects-independently-at-the-same-frequency/)
 *Scientific Inquirer*, Dec. 16, 2026.
