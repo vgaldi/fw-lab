@@ -15,11 +15,16 @@ weight = 45
 
 +++
 
-* A. Alex-Amor and C. Molero [“Manipulating electromagnetic waves beyond space and time,”](https://www.nature.com/articles/s41928-026-01742-w), *Nature Electronics*, Dec. 16, 2026.
+* A. Alex-Amor and C. Molero, [“Manipulating electromagnetic waves beyond space and time,”](https://www.nature.com/articles/s41928-026-01742-w), *Nature Electronics*, Dec. 16, 2026.
+
+* ["One surface, two Jobs: A metasurface that transmits and reflects independently at the same frequency,"](https://scientificinquirer.com/2026/12/16/one-surface-two-jobs-a-metasurface-that-transmits-and-reflects-independently-at-the-same-frequency/)
+*Scientific Inquirer*, Dec. 16, 2026.
+
+* ["A full-duplex metasurface for simultaneous and independent control of radiation and reflection,"](https://www.eurekalert.org/news-releases/1150244)
+*EurekAlert!*, Nov. 3, 2026.
 
 * I. Fadelli, [“A chaos-modulated metasurface for physical-layer secure communications,”](https://techxplore.com/news/2025-07-chaos-modulated-metasurface-physical-layer.html)
 *Tech Xplore*, July 15, 2025.
-
 
 * [“Comunicazioni sicure grazie alla fisica del caos: l’innovativa tecnologia che elimina la crittografia,”](https://roboreporter.it/2025/07/08/comunicazioni-sicure-grazie-alla-fisica-del-caos-linnovativa-tecnologia-che-elimina-la-crittografia/)
 *RoboReporter*, July 8, 2025. :it:
