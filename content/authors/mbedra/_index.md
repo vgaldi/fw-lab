@@ -9,7 +9,7 @@ weight: 44
 
 
 # Role/position
-role: Former visiting Ph.D. Student (now Ph.D. Candidate at University of Batna 2, Algeria)
+role: Former visiting Ph.D. Student (now Ph.D. Candidate at University of Batna 2)
 
 
 # Social/Academic Networking

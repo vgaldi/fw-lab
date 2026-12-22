@@ -5,7 +5,7 @@ title: Anuvansh Gera
 # Is this the primary user of the site?
 superuser: false
 
-weight: 20
+weight: 9
 
 # Role/position
 role: Former visiting B.E. Student (now B.E. student at Birla Institute of Technology and Science)
@@ -16,9 +16,6 @@ role: Former visiting B.E. Student (now B.E. student at Birla Institute of Techn
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
 #   form "mailto:your-email@example.com" or "#contact" for contact widget.
 social:
-  - icon: envelope
-    icon_pack: fas
-    link: 'mailto:f20231162@hyderabad.bits-pilani.ac.in'
 
 # Link to a PDF of your resume/CV from the About widget.
 # To enable, copy your resume/CV to `static/files/cv.pdf` and uncomment the lines below.
