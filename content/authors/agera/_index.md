@@ -5,28 +5,10 @@ title: Anuvansh Gera
 # Is this the primary user of the site?
 superuser: false
 
-weight: 120
+weight: 20
 
 # Role/position
-role: Visiting B.E. Student
-
-# Organizations/Affiliations
-organizations:
-  - name: Birla Institute of Technology and Science, Pilani
-    url: 'https://www.bits-pilani.ac.in'
-  - name: University of Sannio
-    url: 'https://www.unisannio.it/en'
-  - name: Department of Engineering
-    url: 'https://www.ding.unisannio.it'
- 
-# Short bio (displayed in user profile at end of posts)
-bio:
-
-interests:
-  - Metamaterials
-  - Metasurfaces
-  - Nanophotonics
-  - Computational electromagnetics
+role: Former visiting B.E. Student (now B.E. student at Birla Institute of Technology and Science)
 
 
 # Social/Academic Networking
@@ -53,12 +35,12 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Students
+  - Alumni
 ---
 
 **Anuvansh Gera** is a B.E. student in Electronics and Communication Engineering at Birla Institute of Technology and Science, Pilani, India.
 
 His research focuses on metamaterials, metasurfaces, nanophotonics, and computational electromagnetics. 
 
-In September 2026, he joined the Fields \& Waves Lab as a visiting student. He is currently working on applications of space-time-coding metasurfaces and temporal metamaterials.
+From September to November 2026, he was a visiting student at the Fields \& Waves Lab, where he worked on applications of space-time-coding metasurfaces and temporal metamaterials.
 
